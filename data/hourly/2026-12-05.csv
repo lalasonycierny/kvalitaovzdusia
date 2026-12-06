@@ -20,7 +20,9 @@ station_id,pollutant,time,value,quality
 11813,O3,2026-12-05T18:00Z,20,unvalidated
 11813,O3,2026-12-05T19:00Z,24,unvalidated
 11813,O3,2026-12-05T20:00Z,15,unvalidated
-11813,O3,2026-12-05T21:00Z,,missing
+11813,O3,2026-12-05T21:00Z,7,unvalidated
+11813,O3,2026-12-05T22:00Z,,missing
+11813,O3,2026-12-05T23:00Z,11,unvalidated
 11813,PM10,2026-12-05T00:00Z,22,unvalidated
 11813,PM10,2026-12-05T01:00Z,22,unvalidated
 11813,PM10,2026-12-05T02:00Z,22,unvalidated
@@ -43,6 +45,8 @@ station_id,pollutant,time,value,quality
 11813,PM10,2026-12-05T19:00Z,22,unvalidated
 11813,PM10,2026-12-05T20:00Z,24,unvalidated
 11813,PM10,2026-12-05T21:00Z,27,unvalidated
+11813,PM10,2026-12-05T22:00Z,27,unvalidated
+11813,PM10,2026-12-05T23:00Z,36,unvalidated
 11813,PM2.5,2026-12-05T00:00Z,21,unvalidated
 11813,PM2.5,2026-12-05T01:00Z,22,unvalidated
 11813,PM2.5,2026-12-05T02:00Z,21,unvalidated
@@ -65,6 +69,8 @@ station_id,pollutant,time,value,quality
 11813,PM2.5,2026-12-05T19:00Z,17,unvalidated
 11813,PM2.5,2026-12-05T20:00Z,19,unvalidated
 11813,PM2.5,2026-12-05T21:00Z,21,unvalidated
+11813,PM2.5,2026-12-05T22:00Z,13,unvalidated
+11813,PM2.5,2026-12-05T23:00Z,11,unvalidated
 11813,SO2,2026-12-05T00:00Z,,missing
 11813,SO2,2026-12-05T01:00Z,,missing
 11813,SO2,2026-12-05T02:00Z,,missing
@@ -87,6 +93,8 @@ station_id,pollutant,time,value,quality
 11813,SO2,2026-12-05T19:00Z,,missing
 11813,SO2,2026-12-05T20:00Z,,missing
 11813,SO2,2026-12-05T21:00Z,,missing
+11813,SO2,2026-12-05T22:00Z,,missing
+11813,SO2,2026-12-05T23:00Z,,missing
 99111,NO2,2026-12-05T00:00Z,15,unvalidated
 99111,NO2,2026-12-05T01:00Z,14,unvalidated
 99111,NO2,2026-12-05T02:00Z,,missing
@@ -109,6 +117,8 @@ station_id,pollutant,time,value,quality
 99111,NO2,2026-12-05T19:00Z,45,unvalidated
 99111,NO2,2026-12-05T20:00Z,45,unvalidated
 99111,NO2,2026-12-05T21:00Z,42,unvalidated
+99111,NO2,2026-12-05T22:00Z,35,unvalidated
+99111,NO2,2026-12-05T23:00Z,38,unvalidated
 99111,NOX,2026-12-05T00:00Z,15,unvalidated
 99111,NOX,2026-12-05T01:00Z,14,unvalidated
 99111,NOX,2026-12-05T02:00Z,,missing
@@ -131,6 +141,8 @@ station_id,pollutant,time,value,quality
 99111,NOX,2026-12-05T19:00Z,89,unvalidated
 99111,NOX,2026-12-05T20:00Z,81,unvalidated
 99111,NOX,2026-12-05T21:00Z,66,unvalidated
+99111,NOX,2026-12-05T22:00Z,39,unvalidated
+99111,NOX,2026-12-05T23:00Z,53,unvalidated
 99111,O3,2026-12-05T00:00Z,30,unvalidated
 99111,O3,2026-12-05T01:00Z,30,unvalidated
 99111,O3,2026-12-05T02:00Z,29,unvalidated
@@ -148,11 +160,13 @@ station_id,pollutant,time,value,quality
 99111,O3,2026-12-05T14:00Z,23,unvalidated
 99111,O3,2026-12-05T15:00Z,17,unvalidated
 99111,O3,2026-12-05T16:00Z,11,unvalidated
-99111,O3,2026-12-05T17:00Z,,missing
-99111,O3,2026-12-05T18:00Z,,missing
-99111,O3,2026-12-05T19:00Z,,missing
-99111,O3,2026-12-05T20:00Z,,missing
-99111,O3,2026-12-05T21:00Z,,missing
+99111,O3,2026-12-05T17:00Z,,below_detection
+99111,O3,2026-12-05T18:00Z,,below_detection
+99111,O3,2026-12-05T19:00Z,,below_detection
+99111,O3,2026-12-05T20:00Z,,below_detection
+99111,O3,2026-12-05T21:00Z,,below_detection
+99111,O3,2026-12-05T22:00Z,2,unvalidated
+99111,O3,2026-12-05T23:00Z,,below_detection
 99111,PM10,2026-12-05T00:00Z,23,unvalidated
 99111,PM10,2026-12-05T01:00Z,22,unvalidated
 99111,PM10,2026-12-05T02:00Z,23,unvalidated
@@ -175,6 +189,8 @@ station_id,pollutant,time,value,quality
 99111,PM10,2026-12-05T19:00Z,39,unvalidated
 99111,PM10,2026-12-05T20:00Z,40,unvalidated
 99111,PM10,2026-12-05T21:00Z,34,unvalidated
+99111,PM10,2026-12-05T22:00Z,40,unvalidated
+99111,PM10,2026-12-05T23:00Z,51,unvalidated
 99111,PM2.5,2026-12-05T00:00Z,19,unvalidated
 99111,PM2.5,2026-12-05T01:00Z,15,unvalidated
 99111,PM2.5,2026-12-05T02:00Z,15,unvalidated
@@ -197,6 +213,8 @@ station_id,pollutant,time,value,quality
 99111,PM2.5,2026-12-05T19:00Z,23,unvalidated
 99111,PM2.5,2026-12-05T20:00Z,25,unvalidated
 99111,PM2.5,2026-12-05T21:00Z,17,unvalidated
+99111,PM2.5,2026-12-05T22:00Z,17,unvalidated
+99111,PM2.5,2026-12-05T23:00Z,18,unvalidated
 99111,SO2,2026-12-05T00:00Z,2,unvalidated
 99111,SO2,2026-12-05T01:00Z,2,unvalidated
 99111,SO2,2026-12-05T02:00Z,2,unvalidated
@@ -219,6 +237,8 @@ station_id,pollutant,time,value,quality
 99111,SO2,2026-12-05T19:00Z,1,unvalidated
 99111,SO2,2026-12-05T20:00Z,,below_detection
 99111,SO2,2026-12-05T21:00Z,,below_detection
+99111,SO2,2026-12-05T22:00Z,1,unvalidated
+99111,SO2,2026-12-05T23:00Z,2,unvalidated
 99112,CO,2026-12-05T00:00Z,354,unvalidated
 99112,CO,2026-12-05T01:00Z,321,unvalidated
 99112,CO,2026-12-05T02:00Z,333,unvalidated
@@ -241,6 +261,8 @@ station_id,pollutant,time,value,quality
 99112,CO,2026-12-05T19:00Z,704,unvalidated
 99112,CO,2026-12-05T20:00Z,623,unvalidated
 99112,CO,2026-12-05T21:00Z,553,unvalidated
+99112,CO,2026-12-05T22:00Z,526,unvalidated
+99112,CO,2026-12-05T23:00Z,463,unvalidated
 99112,NO2,2026-12-05T00:00Z,,missing
 99112,NO2,2026-12-05T01:00Z,,missing
 99112,NO2,2026-12-05T02:00Z,,missing
@@ -263,6 +285,8 @@ station_id,pollutant,time,value,quality
 99112,NO2,2026-12-05T19:00Z,,missing
 99112,NO2,2026-12-05T20:00Z,,missing
 99112,NO2,2026-12-05T21:00Z,,missing
+99112,NO2,2026-12-05T22:00Z,,missing
+99112,NO2,2026-12-05T23:00Z,,missing
 99112,NOX,2026-12-05T00:00Z,,missing
 99112,NOX,2026-12-05T01:00Z,,missing
 99112,NOX,2026-12-05T02:00Z,,missing
@@ -285,6 +309,8 @@ station_id,pollutant,time,value,quality
 99112,NOX,2026-12-05T19:00Z,,missing
 99112,NOX,2026-12-05T20:00Z,,missing
 99112,NOX,2026-12-05T21:00Z,,missing
+99112,NOX,2026-12-05T22:00Z,,missing
+99112,NOX,2026-12-05T23:00Z,,missing
 99112,PM10,2026-12-05T00:00Z,30,unvalidated
 99112,PM10,2026-12-05T01:00Z,23,unvalidated
 99112,PM10,2026-12-05T02:00Z,24,unvalidated
@@ -307,6 +333,8 @@ station_id,pollutant,time,value,quality
 99112,PM10,2026-12-05T19:00Z,42,unvalidated
 99112,PM10,2026-12-05T20:00Z,46,unvalidated
 99112,PM10,2026-12-05T21:00Z,37,unvalidated
+99112,PM10,2026-12-05T22:00Z,43,unvalidated
+99112,PM10,2026-12-05T23:00Z,50,unvalidated
 99112,PM2.5,2026-12-05T00:00Z,25,unvalidated
 99112,PM2.5,2026-12-05T01:00Z,20,unvalidated
 99112,PM2.5,2026-12-05T02:00Z,24,unvalidated
@@ -329,6 +357,8 @@ station_id,pollutant,time,value,quality
 99112,PM2.5,2026-12-05T19:00Z,29,unvalidated
 99112,PM2.5,2026-12-05T20:00Z,27,unvalidated
 99112,PM2.5,2026-12-05T21:00Z,24,unvalidated
+99112,PM2.5,2026-12-05T22:00Z,26,unvalidated
+99112,PM2.5,2026-12-05T23:00Z,29,unvalidated
 99114,PM10,2026-12-05T00:00Z,29,unvalidated
 99114,PM10,2026-12-05T01:00Z,25,unvalidated
 99114,PM10,2026-12-05T02:00Z,28,unvalidated
@@ -351,6 +381,8 @@ station_id,pollutant,time,value,quality
 99114,PM10,2026-12-05T19:00Z,38,unvalidated
 99114,PM10,2026-12-05T20:00Z,31,unvalidated
 99114,PM10,2026-12-05T21:00Z,45,unvalidated
+99114,PM10,2026-12-05T22:00Z,44,unvalidated
+99114,PM10,2026-12-05T23:00Z,52,unvalidated
 99114,PM2.5,2026-12-05T00:00Z,19,unvalidated
 99114,PM2.5,2026-12-05T01:00Z,17,unvalidated
 99114,PM2.5,2026-12-05T02:00Z,17,unvalidated
@@ -373,6 +405,8 @@ station_id,pollutant,time,value,quality
 99114,PM2.5,2026-12-05T19:00Z,24,unvalidated
 99114,PM2.5,2026-12-05T20:00Z,24,unvalidated
 99114,PM2.5,2026-12-05T21:00Z,25,unvalidated
+99114,PM2.5,2026-12-05T22:00Z,15,unvalidated
+99114,PM2.5,2026-12-05T23:00Z,20,unvalidated
 99117,CO,2026-12-05T00:00Z,424,unvalidated
 99117,CO,2026-12-05T01:00Z,427,unvalidated
 99117,CO,2026-12-05T02:00Z,451,unvalidated
@@ -395,6 +429,8 @@ station_id,pollutant,time,value,quality
 99117,CO,2026-12-05T19:00Z,512,unvalidated
 99117,CO,2026-12-05T20:00Z,500,unvalidated
 99117,CO,2026-12-05T21:00Z,485,unvalidated
+99117,CO,2026-12-05T22:00Z,414,unvalidated
+99117,CO,2026-12-05T23:00Z,525,unvalidated
 99117,NO2,2026-12-05T00:00Z,,missing
 99117,NO2,2026-12-05T01:00Z,,missing
 99117,NO2,2026-12-05T02:00Z,,missing
@@ -417,6 +453,8 @@ station_id,pollutant,time,value,quality
 99117,NO2,2026-12-05T19:00Z,,missing
 99117,NO2,2026-12-05T20:00Z,,missing
 99117,NO2,2026-12-05T21:00Z,,missing
+99117,NO2,2026-12-05T22:00Z,,missing
+99117,NO2,2026-12-05T23:00Z,,missing
 99117,NOX,2026-12-05T00:00Z,,missing
 99117,NOX,2026-12-05T01:00Z,,missing
 99117,NOX,2026-12-05T02:00Z,,missing
@@ -439,6 +477,8 @@ station_id,pollutant,time,value,quality
 99117,NOX,2026-12-05T19:00Z,,missing
 99117,NOX,2026-12-05T20:00Z,,missing
 99117,NOX,2026-12-05T21:00Z,,missing
+99117,NOX,2026-12-05T22:00Z,,missing
+99117,NOX,2026-12-05T23:00Z,,missing
 99117,PM10,2026-12-05T00:00Z,30,unvalidated
 99117,PM10,2026-12-05T01:00Z,28,unvalidated
 99117,PM10,2026-12-05T02:00Z,25,unvalidated
@@ -461,6 +501,8 @@ station_id,pollutant,time,value,quality
 99117,PM10,2026-12-05T19:00Z,35,unvalidated
 99117,PM10,2026-12-05T20:00Z,29,unvalidated
 99117,PM10,2026-12-05T21:00Z,31,unvalidated
+99117,PM10,2026-12-05T22:00Z,41,unvalidated
+99117,PM10,2026-12-05T23:00Z,44,unvalidated
 99117,PM2.5,2026-12-05T00:00Z,13,unvalidated
 99117,PM2.5,2026-12-05T01:00Z,15,unvalidated
 99117,PM2.5,2026-12-05T02:00Z,18,unvalidated
@@ -483,6 +525,8 @@ station_id,pollutant,time,value,quality
 99117,PM2.5,2026-12-05T19:00Z,21,unvalidated
 99117,PM2.5,2026-12-05T20:00Z,13,unvalidated
 99117,PM2.5,2026-12-05T21:00Z,17,unvalidated
+99117,PM2.5,2026-12-05T22:00Z,18,unvalidated
+99117,PM2.5,2026-12-05T23:00Z,21,unvalidated
 99117,SO2,2026-12-05T00:00Z,,missing
 99117,SO2,2026-12-05T01:00Z,,missing
 99117,SO2,2026-12-05T02:00Z,,missing
@@ -505,6 +549,8 @@ station_id,pollutant,time,value,quality
 99117,SO2,2026-12-05T19:00Z,,missing
 99117,SO2,2026-12-05T20:00Z,,missing
 99117,SO2,2026-12-05T21:00Z,,missing
+99117,SO2,2026-12-05T22:00Z,,missing
+99117,SO2,2026-12-05T23:00Z,,missing
 99133,NO2,2026-12-05T00:00Z,40,unvalidated
 99133,NO2,2026-12-05T01:00Z,39,unvalidated
 99133,NO2,2026-12-05T02:00Z,35,unvalidated
@@ -526,6 +572,9 @@ station_id,pollutant,time,value,quality
 99133,NO2,2026-12-05T18:00Z,35,unvalidated
 99133,NO2,2026-12-05T19:00Z,31,unvalidated
 99133,NO2,2026-12-05T20:00Z,28,unvalidated
+99133,NO2,2026-12-05T21:00Z,31,unvalidated
+99133,NO2,2026-12-05T22:00Z,,missing
+99133,NO2,2026-12-05T23:00Z,25,unvalidated
 99133,NOX,2026-12-05T00:00Z,46,unvalidated
 99133,NOX,2026-12-05T01:00Z,50,unvalidated
 99133,NOX,2026-12-05T02:00Z,40,unvalidated
@@ -547,6 +596,9 @@ station_id,pollutant,time,value,quality
 99133,NOX,2026-12-05T18:00Z,39,unvalidated
 99133,NOX,2026-12-05T19:00Z,33,unvalidated
 99133,NOX,2026-12-05T20:00Z,29,unvalidated
+99133,NOX,2026-12-05T21:00Z,33,unvalidated
+99133,NOX,2026-12-05T22:00Z,,missing
+99133,NOX,2026-12-05T23:00Z,26,unvalidated
 99133,O3,2026-12-05T00:00Z,4,unvalidated
 99133,O3,2026-12-05T01:00Z,4,unvalidated
 99133,O3,2026-12-05T02:00Z,6,unvalidated
@@ -568,6 +620,9 @@ station_id,pollutant,time,value,quality
 99133,O3,2026-12-05T18:00Z,9,unvalidated
 99133,O3,2026-12-05T19:00Z,14,unvalidated
 99133,O3,2026-12-05T20:00Z,16,unvalidated
+99133,O3,2026-12-05T21:00Z,10,unvalidated
+99133,O3,2026-12-05T22:00Z,14,unvalidated
+99133,O3,2026-12-05T23:00Z,11,unvalidated
 99133,PM10,2026-12-05T00:00Z,42,unvalidated
 99133,PM10,2026-12-05T01:00Z,36,unvalidated
 99133,PM10,2026-12-05T02:00Z,27,unvalidated
@@ -589,6 +644,9 @@ station_id,pollutant,time,value,quality
 99133,PM10,2026-12-05T18:00Z,30,unvalidated
 99133,PM10,2026-12-05T19:00Z,29,unvalidated
 99133,PM10,2026-12-05T20:00Z,22,unvalidated
+99133,PM10,2026-12-05T21:00Z,26,unvalidated
+99133,PM10,2026-12-05T22:00Z,29,unvalidated
+99133,PM10,2026-12-05T23:00Z,35,unvalidated
 99133,PM2.5,2026-12-05T00:00Z,15,unvalidated
 99133,PM2.5,2026-12-05T01:00Z,16,unvalidated
 99133,PM2.5,2026-12-05T02:00Z,13,unvalidated
@@ -610,6 +668,9 @@ station_id,pollutant,time,value,quality
 99133,PM2.5,2026-12-05T18:00Z,18,unvalidated
 99133,PM2.5,2026-12-05T19:00Z,21,unvalidated
 99133,PM2.5,2026-12-05T20:00Z,13,unvalidated
+99133,PM2.5,2026-12-05T21:00Z,16,unvalidated
+99133,PM2.5,2026-12-05T22:00Z,21,unvalidated
+99133,PM2.5,2026-12-05T23:00Z,28,unvalidated
 99141,CO,2026-12-05T00:00Z,489,unvalidated
 99141,CO,2026-12-05T01:00Z,482,unvalidated
 99141,CO,2026-12-05T02:00Z,478,unvalidated
@@ -632,6 +693,8 @@ station_id,pollutant,time,value,quality
 99141,CO,2026-12-05T19:00Z,496,unvalidated
 99141,CO,2026-12-05T20:00Z,460,unvalidated
 99141,CO,2026-12-05T21:00Z,394,unvalidated
+99141,CO,2026-12-05T22:00Z,370,unvalidated
+99141,CO,2026-12-05T23:00Z,426,unvalidated
 99141,NO2,2026-12-05T00:00Z,32,unvalidated
 99141,NO2,2026-12-05T01:00Z,31,unvalidated
 99141,NO2,2026-12-05T02:00Z,30,unvalidated
@@ -654,6 +717,8 @@ station_id,pollutant,time,value,quality
 99141,NO2,2026-12-05T19:00Z,33,unvalidated
 99141,NO2,2026-12-05T20:00Z,28,unvalidated
 99141,NO2,2026-12-05T21:00Z,24,unvalidated
+99141,NO2,2026-12-05T22:00Z,23,unvalidated
+99141,NO2,2026-12-05T23:00Z,23,unvalidated
 99141,NOX,2026-12-05T00:00Z,55,unvalidated
 99141,NOX,2026-12-05T01:00Z,53,unvalidated
 99141,NOX,2026-12-05T02:00Z,50,unvalidated
@@ -676,6 +741,8 @@ station_id,pollutant,time,value,quality
 99141,NOX,2026-12-05T19:00Z,53,unvalidated
 99141,NOX,2026-12-05T20:00Z,35,unvalidated
 99141,NOX,2026-12-05T21:00Z,40,unvalidated
+99141,NOX,2026-12-05T22:00Z,31,unvalidated
+99141,NOX,2026-12-05T23:00Z,29,unvalidated
 99141,O3,2026-12-05T00:00Z,15,unvalidated
 99141,O3,2026-12-05T01:00Z,15,unvalidated
 99141,O3,2026-12-05T02:00Z,,missing
@@ -698,6 +765,8 @@ station_id,pollutant,time,value,quality
 99141,O3,2026-12-05T19:00Z,22,unvalidated
 99141,O3,2026-12-05T20:00Z,24,unvalidated
 99141,O3,2026-12-05T21:00Z,29,unvalidated
+99141,O3,2026-12-05T22:00Z,28,unvalidated
+99141,O3,2026-12-05T23:00Z,23,unvalidated
 99141,PM10,2026-12-05T00:00Z,45,unvalidated
 99141,PM10,2026-12-05T01:00Z,27,unvalidated
 99141,PM10,2026-12-05T02:00Z,24,unvalidated
@@ -720,6 +789,8 @@ station_id,pollutant,time,value,quality
 99141,PM10,2026-12-05T19:00Z,48,unvalidated
 99141,PM10,2026-12-05T20:00Z,52,unvalidated
 99141,PM10,2026-12-05T21:00Z,46,unvalidated
+99141,PM10,2026-12-05T22:00Z,44,unvalidated
+99141,PM10,2026-12-05T23:00Z,45,unvalidated
 99141,PM2.5,2026-12-05T00:00Z,19,unvalidated
 99141,PM2.5,2026-12-05T01:00Z,12,unvalidated
 99141,PM2.5,2026-12-05T02:00Z,10,unvalidated
@@ -742,6 +813,8 @@ station_id,pollutant,time,value,quality
 99141,PM2.5,2026-12-05T19:00Z,34,unvalidated
 99141,PM2.5,2026-12-05T20:00Z,37,unvalidated
 99141,PM2.5,2026-12-05T21:00Z,32,unvalidated
+99141,PM2.5,2026-12-05T22:00Z,30,unvalidated
+99141,PM2.5,2026-12-05T23:00Z,30,unvalidated
 99501,BZN,2026-12-05T00:00Z,10.2,unvalidated
 99501,BZN,2026-12-05T01:00Z,9.6,unvalidated
 99501,BZN,2026-12-05T02:00Z,4.6,unvalidated
@@ -763,6 +836,9 @@ station_id,pollutant,time,value,quality
 99501,BZN,2026-12-05T18:00Z,2.4,unvalidated
 99501,BZN,2026-12-05T19:00Z,2.5,unvalidated
 99501,BZN,2026-12-05T20:00Z,2.7,unvalidated
+99501,BZN,2026-12-05T21:00Z,2.9,unvalidated
+99501,BZN,2026-12-05T22:00Z,3.3,unvalidated
+99501,BZN,2026-12-05T23:00Z,2.7,unvalidated
 99501,CO,2026-12-05T00:00Z,278,unvalidated
 99501,CO,2026-12-05T01:00Z,406,unvalidated
 99501,CO,2026-12-05T02:00Z,487,unvalidated
@@ -784,6 +860,9 @@ station_id,pollutant,time,value,quality
 99501,CO,2026-12-05T18:00Z,429,unvalidated
 99501,CO,2026-12-05T19:00Z,476,unvalidated
 99501,CO,2026-12-05T20:00Z,499,unvalidated
+99501,CO,2026-12-05T21:00Z,510,unvalidated
+99501,CO,2026-12-05T22:00Z,452,unvalidated
+99501,CO,2026-12-05T23:00Z,406,unvalidated
 99501,NO2,2026-12-05T00:00Z,28,unvalidated
 99501,NO2,2026-12-05T01:00Z,42,unvalidated
 99501,NO2,2026-12-05T02:00Z,38,unvalidated
@@ -805,6 +884,9 @@ station_id,pollutant,time,value,quality
 99501,NO2,2026-12-05T18:00Z,27,unvalidated
 99501,NO2,2026-12-05T19:00Z,37,unvalidated
 99501,NO2,2026-12-05T20:00Z,34,unvalidated
+99501,NO2,2026-12-05T21:00Z,34,unvalidated
+99501,NO2,2026-12-05T22:00Z,31,unvalidated
+99501,NO2,2026-12-05T23:00Z,27,unvalidated
 99501,NOX,2026-12-05T00:00Z,30,unvalidated
 99501,NOX,2026-12-05T01:00Z,65,unvalidated
 99501,NOX,2026-12-05T02:00Z,68,unvalidated
@@ -826,6 +908,9 @@ station_id,pollutant,time,value,quality
 99501,NOX,2026-12-05T18:00Z,29,unvalidated
 99501,NOX,2026-12-05T19:00Z,41,unvalidated
 99501,NOX,2026-12-05T20:00Z,39,unvalidated
+99501,NOX,2026-12-05T21:00Z,38,unvalidated
+99501,NOX,2026-12-05T22:00Z,34,unvalidated
+99501,NOX,2026-12-05T23:00Z,30,unvalidated
 99501,O3,2026-12-05T00:00Z,28,unvalidated
 99501,O3,2026-12-05T01:00Z,10,unvalidated
 99501,O3,2026-12-05T02:00Z,7,unvalidated
@@ -847,6 +932,9 @@ station_id,pollutant,time,value,quality
 99501,O3,2026-12-05T18:00Z,23,unvalidated
 99501,O3,2026-12-05T19:00Z,14,unvalidated
 99501,O3,2026-12-05T20:00Z,16,unvalidated
+99501,O3,2026-12-05T21:00Z,14,unvalidated
+99501,O3,2026-12-05T22:00Z,14,unvalidated
+99501,O3,2026-12-05T23:00Z,17,unvalidated
 99501,PM10,2026-12-05T00:00Z,35,unvalidated
 99501,PM10,2026-12-05T01:00Z,31,unvalidated
 99501,PM10,2026-12-05T02:00Z,21,unvalidated
@@ -868,6 +956,9 @@ station_id,pollutant,time,value,quality
 99501,PM10,2026-12-05T18:00Z,30,unvalidated
 99501,PM10,2026-12-05T19:00Z,23,unvalidated
 99501,PM10,2026-12-05T20:00Z,30,unvalidated
+99501,PM10,2026-12-05T21:00Z,30,unvalidated
+99501,PM10,2026-12-05T22:00Z,29,unvalidated
+99501,PM10,2026-12-05T23:00Z,45,unvalidated
 99501,PM2.5,2026-12-05T00:00Z,33,unvalidated
 99501,PM2.5,2026-12-05T01:00Z,28,unvalidated
 99501,PM2.5,2026-12-05T02:00Z,36,unvalidated
@@ -889,6 +980,9 @@ station_id,pollutant,time,value,quality
 99501,PM2.5,2026-12-05T18:00Z,18,unvalidated
 99501,PM2.5,2026-12-05T19:00Z,14,unvalidated
 99501,PM2.5,2026-12-05T20:00Z,13,unvalidated
+99501,PM2.5,2026-12-05T21:00Z,15,unvalidated
+99501,PM2.5,2026-12-05T22:00Z,18,unvalidated
+99501,PM2.5,2026-12-05T23:00Z,15,unvalidated
 99501,SO2,2026-12-05T00:00Z,14,unvalidated
 99501,SO2,2026-12-05T01:00Z,10,unvalidated
 99501,SO2,2026-12-05T02:00Z,3,unvalidated
@@ -910,6 +1004,9 @@ station_id,pollutant,time,value,quality
 99501,SO2,2026-12-05T18:00Z,1,unvalidated
 99501,SO2,2026-12-05T19:00Z,2,unvalidated
 99501,SO2,2026-12-05T20:00Z,2,unvalidated
+99501,SO2,2026-12-05T21:00Z,2,unvalidated
+99501,SO2,2026-12-05T22:00Z,2,unvalidated
+99501,SO2,2026-12-05T23:00Z,2,unvalidated
 99502,CO,2026-12-05T00:00Z,638,unvalidated
 99502,CO,2026-12-05T01:00Z,534,unvalidated
 99502,CO,2026-12-05T02:00Z,545,unvalidated
@@ -931,6 +1028,9 @@ station_id,pollutant,time,value,quality
 99502,CO,2026-12-05T18:00Z,568,unvalidated
 99502,CO,2026-12-05T19:00Z,673,unvalidated
 99502,CO,2026-12-05T20:00Z,534,unvalidated
+99502,CO,2026-12-05T21:00Z,638,unvalidated
+99502,CO,2026-12-05T22:00Z,568,unvalidated
+99502,CO,2026-12-05T23:00Z,476,unvalidated
 99502,NO2,2026-12-05T00:00Z,42,unvalidated
 99502,NO2,2026-12-05T01:00Z,39,unvalidated
 99502,NO2,2026-12-05T02:00Z,36,unvalidated
@@ -952,6 +1052,9 @@ station_id,pollutant,time,value,quality
 99502,NO2,2026-12-05T18:00Z,43,unvalidated
 99502,NO2,2026-12-05T19:00Z,55,unvalidated
 99502,NO2,2026-12-05T20:00Z,42,unvalidated
+99502,NO2,2026-12-05T21:00Z,37,unvalidated
+99502,NO2,2026-12-05T22:00Z,40,unvalidated
+99502,NO2,2026-12-05T23:00Z,28,unvalidated
 99502,NOX,2026-12-05T00:00Z,89,unvalidated
 99502,NOX,2026-12-05T01:00Z,73,unvalidated
 99502,NOX,2026-12-05T02:00Z,65,unvalidated
@@ -973,6 +1076,9 @@ station_id,pollutant,time,value,quality
 99502,NOX,2026-12-05T18:00Z,58,unvalidated
 99502,NOX,2026-12-05T19:00Z,81,unvalidated
 99502,NOX,2026-12-05T20:00Z,51,unvalidated
+99502,NOX,2026-12-05T21:00Z,46,unvalidated
+99502,NOX,2026-12-05T22:00Z,54,unvalidated
+99502,NOX,2026-12-05T23:00Z,31,unvalidated
 99502,O3,2026-12-05T00:00Z,5,unvalidated
 99502,O3,2026-12-05T01:00Z,4,unvalidated
 99502,O3,2026-12-05T02:00Z,4,unvalidated
@@ -994,6 +1100,9 @@ station_id,pollutant,time,value,quality
 99502,O3,2026-12-05T18:00Z,9,unvalidated
 99502,O3,2026-12-05T19:00Z,4,unvalidated
 99502,O3,2026-12-05T20:00Z,8,unvalidated
+99502,O3,2026-12-05T21:00Z,9,unvalidated
+99502,O3,2026-12-05T22:00Z,7,unvalidated
+99502,O3,2026-12-05T23:00Z,13,unvalidated
 99502,PM10,2026-12-05T00:00Z,65,unvalidated
 99502,PM10,2026-12-05T01:00Z,32,unvalidated
 99502,PM10,2026-12-05T02:00Z,29,unvalidated
@@ -1015,6 +1124,9 @@ station_id,pollutant,time,value,quality
 99502,PM10,2026-12-05T18:00Z,29,unvalidated
 99502,PM10,2026-12-05T19:00Z,33,unvalidated
 99502,PM10,2026-12-05T20:00Z,32,unvalidated
+99502,PM10,2026-12-05T21:00Z,25,unvalidated
+99502,PM10,2026-12-05T22:00Z,37,unvalidated
+99502,PM10,2026-12-05T23:00Z,44,unvalidated
 99502,PM2.5,2026-12-05T00:00Z,49,unvalidated
 99502,PM2.5,2026-12-05T01:00Z,27,unvalidated
 99502,PM2.5,2026-12-05T02:00Z,20,unvalidated
@@ -1036,6 +1148,9 @@ station_id,pollutant,time,value,quality
 99502,PM2.5,2026-12-05T18:00Z,15,unvalidated
 99502,PM2.5,2026-12-05T19:00Z,14,unvalidated
 99502,PM2.5,2026-12-05T20:00Z,12,unvalidated
+99502,PM2.5,2026-12-05T21:00Z,18,unvalidated
+99502,PM2.5,2026-12-05T22:00Z,12,unvalidated
+99502,PM2.5,2026-12-05T23:00Z,16,unvalidated
 99502,SO2,2026-12-05T00:00Z,2,unvalidated
 99502,SO2,2026-12-05T01:00Z,2,unvalidated
 99502,SO2,2026-12-05T02:00Z,2,unvalidated
@@ -1057,6 +1172,9 @@ station_id,pollutant,time,value,quality
 99502,SO2,2026-12-05T18:00Z,2,unvalidated
 99502,SO2,2026-12-05T19:00Z,2,unvalidated
 99502,SO2,2026-12-05T20:00Z,2,unvalidated
+99502,SO2,2026-12-05T21:00Z,2,unvalidated
+99502,SO2,2026-12-05T22:00Z,2,unvalidated
+99502,SO2,2026-12-05T23:00Z,2,unvalidated
 99503,BZN,2026-12-05T00:00Z,1.4,unvalidated
 99503,BZN,2026-12-05T01:00Z,1.2,unvalidated
 99503,BZN,2026-12-05T02:00Z,1.1,unvalidated
@@ -1078,6 +1196,9 @@ station_id,pollutant,time,value,quality
 99503,BZN,2026-12-05T18:00Z,2.6,unvalidated
 99503,BZN,2026-12-05T19:00Z,2.8,unvalidated
 99503,BZN,2026-12-05T20:00Z,3.2,unvalidated
+99503,BZN,2026-12-05T21:00Z,2.7,unvalidated
+99503,BZN,2026-12-05T22:00Z,2.8,unvalidated
+99503,BZN,2026-12-05T23:00Z,2.5,unvalidated
 99503,CO,2026-12-05T00:00Z,336,unvalidated
 99503,CO,2026-12-05T01:00Z,313,unvalidated
 99503,CO,2026-12-05T02:00Z,325,unvalidated
@@ -1099,6 +1220,9 @@ station_id,pollutant,time,value,quality
 99503,CO,2026-12-05T18:00Z,615,unvalidated
 99503,CO,2026-12-05T19:00Z,615,unvalidated
 99503,CO,2026-12-05T20:00Z,661,unvalidated
+99503,CO,2026-12-05T21:00Z,545,unvalidated
+99503,CO,2026-12-05T22:00Z,510,unvalidated
+99503,CO,2026-12-05T23:00Z,464,unvalidated
 99503,H2S,2026-12-05T00:00Z,1,unvalidated
 99503,H2S,2026-12-05T01:00Z,1,unvalidated
 99503,H2S,2026-12-05T02:00Z,1,unvalidated
@@ -1120,6 +1244,9 @@ station_id,pollutant,time,value,quality
 99503,H2S,2026-12-05T18:00Z,1,unvalidated
 99503,H2S,2026-12-05T19:00Z,1,unvalidated
 99503,H2S,2026-12-05T20:00Z,3,unvalidated
+99503,H2S,2026-12-05T21:00Z,1,unvalidated
+99503,H2S,2026-12-05T22:00Z,1,unvalidated
+99503,H2S,2026-12-05T23:00Z,1,unvalidated
 99503,NO2,2026-12-05T00:00Z,27,unvalidated
 99503,NO2,2026-12-05T01:00Z,20,unvalidated
 99503,NO2,2026-12-05T02:00Z,30,unvalidated
@@ -1141,6 +1268,9 @@ station_id,pollutant,time,value,quality
 99503,NO2,2026-12-05T18:00Z,47,unvalidated
 99503,NO2,2026-12-05T19:00Z,48,unvalidated
 99503,NO2,2026-12-05T20:00Z,49,unvalidated
+99503,NO2,2026-12-05T21:00Z,37,unvalidated
+99503,NO2,2026-12-05T22:00Z,33,unvalidated
+99503,NO2,2026-12-05T23:00Z,32,unvalidated
 99503,NOX,2026-12-05T00:00Z,29,unvalidated
 99503,NOX,2026-12-05T01:00Z,21,unvalidated
 99503,NOX,2026-12-05T02:00Z,31,unvalidated
@@ -1162,6 +1292,9 @@ station_id,pollutant,time,value,quality
 99503,NOX,2026-12-05T18:00Z,60,unvalidated
 99503,NOX,2026-12-05T19:00Z,73,unvalidated
 99503,NOX,2026-12-05T20:00Z,83,unvalidated
+99503,NOX,2026-12-05T21:00Z,43,unvalidated
+99503,NOX,2026-12-05T22:00Z,37,unvalidated
+99503,NOX,2026-12-05T23:00Z,35,unvalidated
 99503,O3,2026-12-05T00:00Z,19,unvalidated
 99503,O3,2026-12-05T01:00Z,26,unvalidated
 99503,O3,2026-12-05T02:00Z,16,unvalidated
@@ -1183,6 +1316,9 @@ station_id,pollutant,time,value,quality
 99503,O3,2026-12-05T18:00Z,3,unvalidated
 99503,O3,2026-12-05T19:00Z,,below_detection
 99503,O3,2026-12-05T20:00Z,,below_detection
+99503,O3,2026-12-05T21:00Z,6,unvalidated
+99503,O3,2026-12-05T22:00Z,7,unvalidated
+99503,O3,2026-12-05T23:00Z,7,unvalidated
 99503,PM10,2026-12-05T00:00Z,40,unvalidated
 99503,PM10,2026-12-05T01:00Z,30,unvalidated
 99503,PM10,2026-12-05T02:00Z,30,unvalidated
@@ -1204,6 +1340,9 @@ station_id,pollutant,time,value,quality
 99503,PM10,2026-12-05T18:00Z,36,unvalidated
 99503,PM10,2026-12-05T19:00Z,38,unvalidated
 99503,PM10,2026-12-05T20:00Z,38,unvalidated
+99503,PM10,2026-12-05T21:00Z,44,unvalidated
+99503,PM10,2026-12-05T22:00Z,38,unvalidated
+99503,PM10,2026-12-05T23:00Z,45,unvalidated
 99503,PM2.5,2026-12-05T00:00Z,29,unvalidated
 99503,PM2.5,2026-12-05T01:00Z,26,unvalidated
 99503,PM2.5,2026-12-05T02:00Z,21,unvalidated
@@ -1225,6 +1364,9 @@ station_id,pollutant,time,value,quality
 99503,PM2.5,2026-12-05T18:00Z,22,unvalidated
 99503,PM2.5,2026-12-05T19:00Z,21,unvalidated
 99503,PM2.5,2026-12-05T20:00Z,12,unvalidated
+99503,PM2.5,2026-12-05T21:00Z,23,unvalidated
+99503,PM2.5,2026-12-05T22:00Z,14,unvalidated
+99503,PM2.5,2026-12-05T23:00Z,14,unvalidated
 99503,SO2,2026-12-05T00:00Z,5,unvalidated
 99503,SO2,2026-12-05T01:00Z,5,unvalidated
 99503,SO2,2026-12-05T02:00Z,5,unvalidated
@@ -1246,3 +1388,6 @@ station_id,pollutant,time,value,quality
 99503,SO2,2026-12-05T18:00Z,4,unvalidated
 99503,SO2,2026-12-05T19:00Z,4,unvalidated
 99503,SO2,2026-12-05T20:00Z,4,unvalidated
+99503,SO2,2026-12-05T21:00Z,4,unvalidated
+99503,SO2,2026-12-05T22:00Z,4,unvalidated
+99503,SO2,2026-12-05T23:00Z,4,unvalidated
