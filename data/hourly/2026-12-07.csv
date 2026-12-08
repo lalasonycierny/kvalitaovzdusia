@@ -672,7 +672,7 @@ station_id,pollutant,time,value,quality
 99133,PM2.5,2026-12-07T22:00Z,21,unvalidated
 99133,PM2.5,2026-12-07T23:00Z,25,unvalidated
 99141,CO,2026-12-07T00:00Z,206,unvalidated
-99141,CO,2026-12-07T01:00Z,,missing
+99141,CO,2026-12-07T01:00Z,209,unvalidated
 99141,CO,2026-12-07T02:00Z,,missing
 99141,CO,2026-12-07T03:00Z,,missing
 99141,CO,2026-12-07T04:00Z,,missing
@@ -744,7 +744,7 @@ station_id,pollutant,time,value,quality
 99141,NOX,2026-12-07T22:00Z,30,unvalidated
 99141,NOX,2026-12-07T23:00Z,24,unvalidated
 99141,O3,2026-12-07T00:00Z,55,unvalidated
-99141,O3,2026-12-07T01:00Z,,missing
+99141,O3,2026-12-07T01:00Z,54,unvalidated
 99141,O3,2026-12-07T02:00Z,,missing
 99141,O3,2026-12-07T03:00Z,,missing
 99141,O3,2026-12-07T04:00Z,,missing
@@ -768,7 +768,7 @@ station_id,pollutant,time,value,quality
 99141,O3,2026-12-07T22:00Z,67,unvalidated
 99141,O3,2026-12-07T23:00Z,55,unvalidated
 99141,PM10,2026-12-07T00:00Z,14,unvalidated
-99141,PM10,2026-12-07T01:00Z,,missing
+99141,PM10,2026-12-07T01:00Z,13,unvalidated
 99141,PM10,2026-12-07T02:00Z,,missing
 99141,PM10,2026-12-07T03:00Z,,missing
 99141,PM10,2026-12-07T04:00Z,,missing
@@ -792,7 +792,7 @@ station_id,pollutant,time,value,quality
 99141,PM10,2026-12-07T22:00Z,37,unvalidated
 99141,PM10,2026-12-07T23:00Z,36,unvalidated
 99141,PM2.5,2026-12-07T00:00Z,14,unvalidated
-99141,PM2.5,2026-12-07T01:00Z,,missing
+99141,PM2.5,2026-12-07T01:00Z,11,unvalidated
 99141,PM2.5,2026-12-07T02:00Z,,missing
 99141,PM2.5,2026-12-07T03:00Z,,missing
 99141,PM2.5,2026-12-07T04:00Z,,missing
