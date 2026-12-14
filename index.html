@@ -27,7 +27,9 @@ select{font:inherit;color:var(--ink);background:var(--panel);border:1.5px solid 
 #map{height:min(64vh,600px);min-height:360px;border:1.5px solid var(--ink);border-radius:6px;background:#d9e2ea}
 .pin{display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.35);font:700 .8rem/1 "Bricolage Grotesque",system-ui,sans-serif;color:#10201A}
 .scale{display:grid;grid-template-columns:repeat(4,1fr);max-width:34rem;margin:10px 0 0;padding:0;border-radius:6px;overflow:hidden}
-.scale li{list-style:none;padding:20px 8px 6px;font-size:.78rem;line-height:1.2;color:#10201A}
+.scale li{list-style:none;padding:10px 10px 8px;font-size:.78rem;line-height:1.25;color:#10201A}
+.scale b{display:block;font-size:.92rem}
+.scale span{opacity:.85}
 .scale li:nth-child(1){background:#4FB3A0}.scale li:nth-child(2){background:#EBC93F}
 .scale li:nth-child(3){background:#E8873B}.scale li:nth-child(4){background:#C8484E;color:#fff}
 .note{color:var(--mute);font-size:.88rem;margin:8px 0 0;max-width:46em}
@@ -43,6 +45,17 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 footer{padding-top:44px;padding-bottom:48px;color:var(--mute);font-size:.88rem}
 footer a{color:var(--accent)}
 .leaflet-popup-content{font-family:"Bricolage Grotesque",system-ui,sans-serif}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin:14px 0 0}
+.card{background:var(--panel);border:1.5px solid var(--ink);border-top:8px solid var(--grey,#9AA7AE);border-radius:6px;padding:14px 16px 12px}
+.card h3{margin:0 0 2px;font-size:1rem}
+.card .big{font-size:2.2rem;font-weight:800;line-height:1.05;letter-spacing:-.02em}
+.card .big small{font-size:.9rem;font-weight:400;color:var(--mute)}
+.pill{display:inline-block;padding:1px 10px;border-radius:999px;font-size:.8rem;font-weight:600;color:#10201A}
+.card .when,.card .stats{color:var(--mute);font-size:.85rem;margin:4px 0 0}
+.card svg{display:block;width:100%;height:56px;margin:10px 0 2px}
+.avg24{background:var(--panel);border:1.5px solid var(--ink);border-radius:6px;padding:14px 16px 8px;margin:14px 0 0}
+.avg24 svg{display:block;width:100%;height:auto}
+.avg24 .cap{color:var(--mute);font-size:.85rem;margin:6px 0 4px}
 </style>
 </head>
 <body>
@@ -60,6 +73,13 @@ footer a{color:var(--accent)}
   <div id="map" role="img" aria-label="Mapa meracích staníc s posledným meraním"></div>
   <ul class="scale" id="scale"></ul>
   <p class="note">Farebné pásma sú orientačné a nie sú zdravotné limity. Šedá značka znamená, že stanica pre túto látku nemá platné meranie.</p>
+
+  <section>
+    <h2>Stanice</h2>
+    <p class="note">Posledné meranie a vývoj za posledných 24 hodín, zoradené od najvyššej hodnoty.</p>
+    <div class="avg24" id="avg24"></div>
+    <div class="cards" id="cards"></div>
+  </section>
 
   <section>
     <h2>Krátkodobo</h2>
@@ -107,7 +127,10 @@ Chart.defaults.maintainAspectRatio = false;
 
 async function txt(u){ const r = await fetch(u, {cache: 'no-cache'}); if(!r.ok) throw new Error(u + ' (' + r.status + ')'); return r.text(); }
 function csv(t){ const L = t.trim().split('\n'); const h = L[0].split(','); return L.slice(1).filter(Boolean).map(l => { const c = l.split(','); const o = {}; h.forEach((k,i) => o[k] = c[i]); return o; }); }
-const colorFor = (pol, v) => { const b = BANDS[pol]; if(!b) return GREY; return v <= b[0] ? COL[0] : v <= b[1] ? COL[1] : v <= b[2] ? COL[2] : COL[3]; };
+const BAND_NAMES = ['Dobrá', 'Zhoršená', 'Zlá', 'Veľmi zlá'];
+const bandIdx = (pol, v) => { const b = BANDS[pol]; if(!b || v === null) return -1; return v <= b[0] ? 0 : v <= b[1] ? 1 : v <= b[2] ? 2 : 3; };
+const colorFor = (pol, v) => { const i = bandIdx(pol, v); return i < 0 ? GREY : COL[i]; };
+const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const compass = d => ['S','SV','V','JV','J','JZ','Z','SZ'][Math.round(((d % 360) + 360) % 360 / 45) % 8];
 const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 
@@ -127,7 +150,8 @@ const stName = id => (meta.stations.find(s => s.id === id) || {name: id}).name;
 function renderScale(pol){
   const b = BANDS[pol];
   $('scale').innerHTML = b
-    ? ['do ' + b[0], b[0] + ' až ' + b[1], b[1] + ' až ' + b[2], 'nad ' + b[2]].map(t => '<li>' + t + '</li>').join('')
+    ? ['do ' + b[0], b[0] + ' až ' + b[1], b[1] + ' až ' + b[2], 'nad ' + b[2]]
+        .map((t, i) => '<li><b>' + BAND_NAMES[i] + '</b><span>' + t + ' µg/m³</span></li>').join('')
     : '<li style="grid-column:1/-1;background:' + GREY + '">Pre túto látku nie sú pásma, značky sú šedé.</li>';
 }
 
@@ -159,6 +183,95 @@ function lineChart(id, labels, datasets, opts){
       elements: {point: {radius: 0, hoverRadius: 4}, line: {borderWidth: 2, tension: .15}},
       scales: {x: {grid: {display: false}, ticks: {maxTicksLimit: 8, maxRotation: 0, color: css('--mute')}},
         y: {beginAtZero: true, grid: {color: css('--line')}, ticks: {color: css('--mute')}, title: {display: true, text: 'µg/m³', color: css('--mute')}}}}});
+}
+
+// SVG čiara z bodov [{t, v}] v okne [t0, t1]; medzery (v === null) čiaru prerušia.
+function sparkSVG(pts, t0, t1, ymax, color, w, h, pad){
+  const X = t => pad + (t - t0) / (t1 - t0) * (w - 2 * pad);
+  const Y = v => h - pad - Math.min(v, ymax) / ymax * (h - 2 * pad);
+  let d = '', pen = false;
+  for(const x of pts){
+    if(x.v === null){ pen = false; continue; }
+    d += (pen ? 'L' : 'M') + X(+x.t).toFixed(1) + ' ' + Y(x.v).toFixed(1) + ' ';
+    pen = true;
+  }
+  const last = [...pts].reverse().find(x => x.v !== null);
+  const dot = last ? '<circle cx="' + X(+last.t).toFixed(1) + '" cy="' + Y(last.v).toFixed(1) + '" r="3" fill="' + color + '"/>' : '';
+  return '<svg viewBox="0 0 ' + w + ' ' + h + '" preserveAspectRatio="none" role="img" aria-label="Vývoj za posledných 24 hodín">'
+    + '<path d="' + d.trim() + '" fill="none" stroke="' + color + '" stroke-width="2" stroke-linejoin="round"/>' + dot + '</svg>';
+}
+
+function renderCards(pol){
+  const stations = byStation[pol] || {};
+  const all = Object.values(stations).flat().filter(x => x.v !== null);
+  const t1 = all.length ? Math.max(...all.map(x => +x.t)) : Date.now();
+  const t0 = t1 - 24 * 3600e3;
+  const rows = meta.stations.filter(st => st.pollutants.includes(pol)).map(st => {
+    const ser = (stations[st.id] || []).filter(x => +x.t > t0 && +x.t <= t1);
+    const vals = ser.filter(x => x.v !== null);
+    const last = vals.length ? vals[vals.length - 1] : null;
+    return {st, ser, vals, last};
+  }).sort((a, b) => (b.last ? b.last.v : -1) - (a.last ? a.last.v : -1));
+  $('cards').innerHTML = rows.map(({st, ser, vals, last}) => {
+    const i = last ? bandIdx(pol, last.v) : -1;
+    const color = last ? colorFor(pol, last.v) : GREY;
+    const ymax = Math.max(...vals.map(x => x.v), (BANDS[pol] || [0])[0], 1) * 1.15;
+    const stats = vals.length
+      ? '24 h: priemer ' + nf.format(vals.reduce((a, x) => a + x.v, 0) / vals.length)
+        + ' · min ' + nf.format(Math.min(...vals.map(x => x.v)))
+        + ' · max ' + nf.format(Math.max(...vals.map(x => x.v))) + ' µg/m³'
+      : 'Za posledných 24 hodín bez platného merania.';
+    return '<article class="card" style="--grey:' + color + ';border-top-color:' + color + '">'
+      + '<h3>' + esc(st.name) + '</h3>'
+      + '<div class="big">' + (last ? nf.format(last.v) + ' <small>µg/m³</small>' : '–') + '</div>'
+      + (i >= 0 ? '<span class="pill" style="background:' + COL[i] + (i === 3 ? ';color:#fff' : '') + '">' + BAND_NAMES[i] + '</span>' : '')
+      + '<p class="when">' + (last ? fmtDT(last.t) + (last.q === 'unvalidated' ? ' · predbežné' : '') : 'bez platného merania') + '</p>'
+      + (vals.length > 1 ? sparkSVG(ser, t0, t1, ymax, color, 260, 56, 4) : '')
+      + '<p class="stats">' + stats + '</p></article>';
+  }).join('') || '<p class="note">Pre túto látku nemeria žiadna stanica.</p>';
+  renderAvg24(pol, stations, t0, t1);
+}
+
+// Priemer všetkých staníc po hodinách za 24 h, pozadie = farebné pásma látky.
+function renderAvg24(pol, stations, t0, t1){
+  const byTime = new Map();
+  for(const ser of Object.values(stations)) for(const x of ser)
+    if(x.v !== null && +x.t > t0 && +x.t <= t1){
+      const a = byTime.get(+x.t) || []; a.push(x.v); byTime.set(+x.t, a);
+    }
+  const pts = [...byTime.entries()].sort((a, b) => a[0] - b[0])
+    .map(([t, vs]) => ({t: new Date(t), v: vs.reduce((a, v) => a + v, 0) / vs.length}));
+  if(pts.length < 2){ $('avg24').innerHTML = '<p class="cap">Vývoj za 24 hodín zatiaľ nie je k dispozícii.</p>'; return; }
+  const b = BANDS[pol];
+  const ymax = Math.max(...pts.map(x => x.v), b ? b[1] : 0, 1) * 1.15;
+  const W = 720, H = 190, PL = 44, PR = 10, PT = 10, PB = 24;
+  const X = t => PL + (t - t0) / (t1 - t0) * (W - PL - PR);
+  const Y = v => H - PB - Math.min(v, ymax) / ymax * (H - PT - PB);
+  let bg = '';
+  if(b){
+    const edges = [0, b[0], b[1], b[2], ymax];
+    for(let i = 0; i < 4; i++){
+      const top = Y(Math.min(edges[i + 1], ymax)), bot = Y(Math.min(edges[i], ymax));
+      if(bot > top) bg += '<rect x="' + PL + '" y="' + top.toFixed(1) + '" width="' + (W - PL - PR)
+        + '" height="' + (bot - top).toFixed(1) + '" fill="' + COL[i] + '" opacity="0.16"/>';
+    }
+  }
+  const ticks = [0, ymax / 2, ymax].map(v =>
+    '<text x="' + (PL - 6) + '" y="' + (Y(v) + 4).toFixed(1) + '" text-anchor="end" font-size="11" fill="currentColor" opacity="0.65">'
+    + nf.format(v) + '</text>').join('');
+  const hours = [0, 6, 12, 18, 24].map(h => {
+    const t = t0 + h * 3600e3;
+    const label = new Date(t).toLocaleTimeString('sk-SK', {timeZone: TZ, hour: '2-digit', minute: '2-digit'});
+    return '<text x="' + X(t).toFixed(1) + '" y="' + (H - 6) + '" text-anchor="middle" font-size="11" fill="currentColor" opacity="0.65">' + label + '</text>';
+  }).join('');
+  const line = pts.map((x, i) => (i ? 'L' : 'M') + X(+x.t).toFixed(1) + ' ' + Y(x.v).toFixed(1)).join(' ');
+  const lastPt = pts[pts.length - 1];
+  $('avg24').innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Priemerný vývoj za posledných 24 hodín">'
+    + bg + ticks + hours
+    + '<path d="' + line + '" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round"/>'
+    + '<circle cx="' + X(+lastPt.t).toFixed(1) + '" cy="' + Y(lastPt.v).toFixed(1) + '" r="4" fill="var(--accent)"/></svg>'
+    + '<p class="cap">Priemer staníc za posledných 24 hodín (µg/m³), pozadie = pásma látky. Posledná hodnota priemeru: '
+    + nf.format(lastPt.v) + ' µg/m³ (' + fmtDT(lastPt.t) + ').</p>';
 }
 
 function renderShort(pol){
@@ -214,7 +327,7 @@ async function loadWind(days){
 
 function renderAll(){
   const pol = $('pol').value;
-  renderScale(pol); renderMap(pol); renderShort(pol); renderLong(pol);
+  renderScale(pol); renderMap(pol); renderCards(pol); renderShort(pol); renderLong(pol);
 }
 
 async function main(){
