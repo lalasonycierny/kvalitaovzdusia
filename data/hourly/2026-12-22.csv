@@ -3,7 +3,7 @@ station_id,pollutant,time,value,quality
 11813,O3,2026-12-22T01:00Z,20,unvalidated
 11813,O3,2026-12-22T02:00Z,8,unvalidated
 11813,O3,2026-12-22T03:00Z,20,unvalidated
-11813,O3,2026-12-22T04:00Z,,missing
+11813,O3,2026-12-22T04:00Z,27,unvalidated
 11813,O3,2026-12-22T05:00Z,30,unvalidated
 11813,O3,2026-12-22T06:00Z,29,unvalidated
 11813,O3,2026-12-22T07:00Z,23,unvalidated
