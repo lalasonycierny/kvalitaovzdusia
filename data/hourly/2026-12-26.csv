@@ -1,0 +1,3 @@
+station_id,pollutant,time,value,quality
+99801,PM10,2026-12-26T00:00Z,11,unvalidated
+99801,PM2.5,2026-12-26T00:00Z,1,unvalidated
