@@ -70,7 +70,7 @@ station_id,pollutant,time,value,quality
 11813,PM2.5,2026-12-29T20:00Z,2,unvalidated
 11813,PM2.5,2026-12-29T21:00Z,1,unvalidated
 11813,PM2.5,2026-12-29T22:00Z,1,unvalidated
-11813,PM2.5,2026-12-29T23:00Z,,missing
+11813,PM2.5,2026-12-29T23:00Z,,below_detection
 11813,SO2,2026-12-29T00:00Z,3,unvalidated
 11813,SO2,2026-12-29T01:00Z,3,unvalidated
 11813,SO2,2026-12-29T02:00Z,3,unvalidated
@@ -214,7 +214,7 @@ station_id,pollutant,time,value,quality
 99111,PM2.5,2026-12-29T20:00Z,,below_detection
 99111,PM2.5,2026-12-29T21:00Z,,below_detection
 99111,PM2.5,2026-12-29T22:00Z,2,unvalidated
-99111,PM2.5,2026-12-29T23:00Z,,missing
+99111,PM2.5,2026-12-29T23:00Z,,below_detection
 99111,SO2,2026-12-29T00:00Z,2,unvalidated
 99111,SO2,2026-12-29T01:00Z,1,unvalidated
 99111,SO2,2026-12-29T02:00Z,2,unvalidated
