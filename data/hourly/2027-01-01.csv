@@ -453,8 +453,8 @@ station_id,pollutant,time,value,quality
 99117,SO2,2027-01-01T19:00Z,,below_detection
 99117,SO2,2027-01-01T20:00Z,3,unvalidated
 99117,SO2,2027-01-01T21:00Z,,below_detection
-99117,SO2,2027-01-01T22:00Z,,below_detection
-99117,SO2,2027-01-01T23:00Z,,below_detection
+99117,SO2,2027-01-01T22:00Z,,missing
+99117,SO2,2027-01-01T23:00Z,,missing
 99133,NO2,2027-01-01T00:00Z,4,unvalidated
 99133,NO2,2027-01-01T01:00Z,3,unvalidated
 99133,NO2,2027-01-01T02:00Z,6,unvalidated
